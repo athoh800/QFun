@@ -18,6 +18,12 @@ jobs:
         java-version: '21'
         distribution: 'temurin'
 
+    - name: Install Ninja
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y ninja-build
+        ln -s /usr/bin/ninja ./ninja
+
     - name: Grant execute permission for gradlew
       run: chmod +x gradlew
 
